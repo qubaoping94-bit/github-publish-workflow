@@ -1,0 +1,3 @@
+display_name: GitHub Publish Workflow
+short_description: Package, categorize, commit, and publish Mike's reusable work to GitHub.
+default_prompt: Upload this project to my GitHub, classify it properly, create a clean repo, push it, and remember the workflow for next time.
